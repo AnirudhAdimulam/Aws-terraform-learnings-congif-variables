@@ -1,0 +1,14 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+.env
+.env.*
+*.pem
+*.key
+.terraform/providers/registry.terraform.io/hashicorp/aws/6.74.0/windows_amd64/terraform-provider-aws_v6.74.0_x5.exe

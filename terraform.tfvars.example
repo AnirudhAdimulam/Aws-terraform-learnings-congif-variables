@@ -1,0 +1,5 @@
+my_ip_cidr = "78.42.35.200/32"
+vpc_cidr = "10.40.0.0/16"
+public_subnet_cidr = "10.40.1.0/24"
+project_name = "terraform-level02"
+instance_type="t3.micro"
